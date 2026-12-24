@@ -1,6 +1,8 @@
-# Hide Counts Until Answer
+# Anki Hidden Counts
 
 Anki add-on: on whitelisted decks, hide the bottom-bar new / learning / review counts on the **question**, and show them again after the **answer**. Every other deck keeps stock Anki behavior.
+
+Inside Anki the add-on still appears as **Hide Counts Until Answer**. That is the manifest `name` (the add-on list entry) and the Tools menu item **Tools → Hide Counts Until Answer: Choose Decks…**. The package folder stays `hide_counts_until_answer`.
 
 This is display only. It does not answer cards, edit ease buttons, change queues, or write the collection. The only thing it saves is its own add-on config.
 
